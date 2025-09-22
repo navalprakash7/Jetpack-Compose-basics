@@ -39,3 +39,16 @@ This project covers the following **Jetpack Compose** and Android development co
 
 - **Preview Composables**
   - `@Preview` annotation for visual testing in Android Studio
+ 
+---
+
+## Screenshots
+
+<p float="left">
+  <img src="https://github.com/navalprakash7/Jetpack-Compose-basics/releases/download/v1.0/Screenshot.from.2025-09-22.14-55-36.png" width="300" />
+  <img src="https://github.com/navalprakash7/Jetpack-Compose-basics/releases/download/v1.0/Screenshot.from.2025-09-22.14-55-42.png" width="300" />
+  <img src="https://github.com/navalprakash7/Jetpack-Compose-basics/releases/download/v1.0/Screenshot.from.2025-09-22.14-55-27.png" width="300" />
+</p>
+
+
+
